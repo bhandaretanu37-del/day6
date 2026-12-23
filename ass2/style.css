@@ -1,0 +1,124 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f0ff;
+    margin: 0;
+    padding: 40px 15px;
+}
+
+.container {
+    width: 550px;
+    max-width: 90%;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(80, 50, 150, 0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #17174b;
+    margin-bottom: 30px;
+}
+
+.input-section {
+    display: flex;
+    gap: 12px;
+}
+
+input {
+    flex: 1;
+    padding: 13px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+}
+
+.input-section button {
+    background: #7025d5;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.count-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 22px 0;
+}
+
+.count-section div {
+    flex: 1;
+    padding: 15px;
+    text-align: center;
+    background: #e5f1ff;
+    border-radius: 10px;
+    font-weight: bold;
+    color: #173b78;
+}
+
+.count-section div:last-child {
+    background: #e5f7e8;
+    color: green;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f8f8f8;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 17px;
+}
+
+.task-text {
+    flex: 1;
+    margin-left: 12px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+.task-done {
+    background-color: #dff5e1;
+    border: 1px solid #b5e6bb;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.delete-btn {
+    background: #e32626;
+    color: white;
+    border: none;
+    padding: 9px 12px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+@media (max-width: 500px) {
+    .input-section {
+        flex-direction: column;
+    }
+
+    .count-section {
+        flex-direction: column;
+    }
+}
